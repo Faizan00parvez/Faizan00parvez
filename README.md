@@ -1,34 +1,70 @@
 # Faizan Parvez
 
-I build cloud and DevOps experiments you can run in a browser. My latest two started with questions I wanted to test for myself. How can a checkout dashboard look healthy when shoppers are waiting? When should a rollout stop sending traffic to a new release?
+**Cloud, DevOps & Full-Stack Engineer** building zero-storage web products, browser-runnable reliability labs, and automated cloud infrastructure.
 
-Based in Greater Noida and open to early-career cloud and DevOps roles.
+Currently building **[BeamTray](https://beamtray.site/)** — encrypted, zero-storage file transfer across iPhone, Windows, and browsers. Previously shipped **[DropHost](https://drophost.site/)** and published cloud scheduling research on **[IEEE Xplore](https://ieeexplore.ieee.org/document/11389684)**. Based in Greater Noida and open to Cloud, DevOps, and Systems Engineering roles.
 
-## Slip 025
+<p>
+  <a href="https://faizan00parvez.github.io/"><img src="https://img.shields.io/badge/Portfolio-faizan00parvez.github.io-161b22?style=flat&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://x.com/faizanxbuilds"><img src="https://img.shields.io/badge/X-@faizanxbuilds-161b22?style=flat&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://www.linkedin.com/in/faizan-parvez-59b8a91b9/"><img src="https://img.shields.io/badge/LinkedIn-Faizan_Parvez-161b22?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://ieeexplore.ieee.org/document/11389684"><img src="https://img.shields.io/badge/IEEE_Xplore-Published_Paper-161b22?style=flat&logo=ieee&logoColor=white" alt="IEEE Xplore" /></a>
+</p>
 
-**All 100 checkouts succeeded. Order 025 took 639 ms.** Four slow orders slipped past the overall p95. Open order 025 and follow its trace into shipping to see where 624 ms went. Switch to recovery to see the same route complete in about 30 ms.
+<div align="center">
+  <br />
+  <a href="https://github.com/Faizan00parvez">
+    <img src="https://streak-stats.demolab.com?user=Faizan00parvez&background=0D1117&border=30363D&stroke=30363D&ring=39D353&fire=39D353&currStreakNum=FFFFFF&sideNums=E6EDF3&currStreakLabel=39D353&sideLabels=8B949E&dates=8B949E&border_radius=10" alt="Faizan Parvez GitHub Streak" />
+  </a>
+</div>
 
-[Investigate order 025](https://checkout-incident-lab.vercel.app/) / [Slip 025 code and setup](https://github.com/Faizan00parvez/checkout-incident-lab)
+---
 
-## Holdpoint
+### Shipped Products
 
-**Would you stop a rollout after its first error?** I sent every fifth request to a new version and gave the router a rule to follow. In the faulty run, 3 of the first 20 responses from that version failed. Step ahead to request 105 to see which version handled it after the router stopped the rollout.
+| Project | What it does | Links |
+| :--- | :--- | :--- |
+| **BeamTray** | Zero-storage encrypted file transfer across iPhone, Windows, and browsers (multi-channel WebRTC, OPFS streaming, RAM-only HTTP/2 relay). | [Live](https://beamtray.site/) · [Code](https://github.com/Faizan00parvez/beamtray) |
+| **DropHost** | Zero-account static hosting with a built-in Form Inbox and class attendance sheets on Cloudflare Workers, Pages, and D1. | [Live](https://drophost.site/) · [Code](https://github.com/Faizan00parvez/drophost) |
+| **SeenByAI** | AI-search visibility audit and copy-paste fix engine for local businesses. | [Live](https://seenbyai-one.vercel.app/) · [Code](https://github.com/Faizan00parvez/seenbyai) |
+| **CommitBeat** | Interactive GitHub contribution graph turned into a live Web Audio synth & drum sequencer. | [Live](https://faizan00parvez.github.io/commit-beat/) · [Code](https://github.com/Faizan00parvez/commit-beat) |
 
-[Replay the rollout](https://faizan00parvez.github.io/holdpoint/) / [Holdpoint code and setup](https://github.com/Faizan00parvez/holdpoint)
+---
 
-## More of my work
+### Cloud, DevOps & Reliability Labs
 
-- **PulseDeck** checks service uptime on a schedule and keeps the results in Git. [Live status](https://faizanxbuilds-status.vercel.app/) / [Probe and incident workflow](https://github.com/Faizan00parvez/pulsedeck)
-- **DeployWatch** uses GitHub Actions, Helm and Argo CD to deliver changes to Kubernetes. [Explore the delivery pipeline](https://github.com/faizanxbuilds/DeployWatch)
-- **CloudForge** provisions AWS networking, compute, storage and monitoring with Terraform. [Explore the infrastructure modules](https://github.com/Faizan00parvez/cloudforge-aws-infra)
-- **Cloud scheduling research** compares how three algorithms distribute work across a cluster. [Read the paper on IEEE Xplore](https://ieeexplore.ieee.org/document/11389684)
+- **Slip 025** — Interactive checkout latency incident lab built on 300 measured orders and distributed traces, showing how slow requests slip past overall p95. · [Investigate](https://checkout-incident-lab.vercel.app/) · [Code](https://github.com/Faizan00parvez/checkout-incident-lab)
+- **Holdpoint** — Canary rollout simulator with recorded promote/abort scenarios and automated error-threshold routing. · [Replay](https://faizan00parvez.github.io/holdpoint/) · [Code](https://github.com/Faizan00parvez/holdpoint)
+- **Backread** — Tooling to verify rollback compatibility before shipping releases. · [Code](https://github.com/Faizan00parvez/backread)
+- **PulseDeck** — Public uptime monitor using Git as the monitoring database, scheduled probing via GitHub Actions, and automatic incident issues. · [Live Status](https://faizanxbuilds-status.vercel.app/) · [Code](https://github.com/Faizan00parvez/pulsedeck)
+- **DeployWatch** — GitOps delivery pipeline using GitHub Actions, Helm, and Argo CD on Kubernetes. · [Code](https://github.com/faizanxbuilds/DeployWatch)
+- **CloudForge** — Modular AWS infrastructure automation in Terraform (VPC, EC2, S3, IAM, CloudWatch). · [Code](https://github.com/Faizan00parvez/cloudforge-aws-infra)
+- **DevOps Portfolio Lab** — End-to-end infrastructure lab with Docker, Kubernetes (kind + Helm), Ansible, Terraform (LocalStack), CI/CD, and security scanning. · [Code](https://github.com/Faizan00parvez/devops-portfolio-lab)
 
-## Credentials
+---
 
-- [AWS Certified Cloud Practitioner](https://www.credly.com/badges/dcd999c2-ef93-4405-88f2-8c0108ddb70d/public_url)
-- [AWS Academy Cloud Architecting](https://www.credly.com/badges/630ed6cf-18c4-40dc-96a4-c0848406f34e/public_url)
-- [AWS Academy Microservices and CI/CD](https://www.credly.com/badges/a558f4fc-4857-49ab-a140-5329b259ea10/public_url)
+### Research, Client Work & Credentials
 
-## Find me
+- **Published Research:** Cloud task scheduling study comparing three cluster distribution algorithms — [Read on IEEE Xplore](https://ieeexplore.ieee.org/document/11389684)
+- **Client Delivery:** Designed and deployed 4 production websites for **GREET Group of Institutions** ([Teacher Training](https://greetteachertrainingcollege.in/), [Degree](https://github.com/Faizan00parvez/greet-degree-college), [Nursing](https://github.com/Faizan00parvez/greet-nursing-college), and [Physical Education](https://github.com/Faizan00parvez/greet-college-of-physical-education))
+- **Certifications:**
+  - [AWS Certified Cloud Practitioner](https://www.credly.com/badges/dcd999c2-ef93-4405-88f2-8c0108ddb70d/public_url)
+  - [AWS Academy Cloud Architecting](https://www.credly.com/badges/630ed6cf-18c4-40dc-96a4-c0848406f34e/public_url)
+  - [AWS Academy Microservices and CI/CD](https://www.credly.com/badges/a558f4fc-4857-49ab-a140-5329b259ea10/public_url)
 
-I share experiments in progress on [X](https://x.com/faizanxbuilds). For my background or opportunities, visit my [portfolio](https://faizan00parvez.github.io/) or connect on [LinkedIn](https://www.linkedin.com/in/faizan-parvez-59b8a91b9/).
+---
+
+### Stack
+
+<p>
+  <img src="https://img.shields.io/badge/AWS-161b22?style=flat&logo=amazonwebservices&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/Terraform-161b22?style=flat&logo=terraform&logoColor=white" alt="Terraform" />
+  <img src="https://img.shields.io/badge/Docker-161b22?style=flat&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Kubernetes-161b22?style=flat&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-161b22?style=flat&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Argo_CD-161b22?style=flat&logo=argo&logoColor=white" alt="Argo CD" />
+  <img src="https://img.shields.io/badge/Cloudflare_Workers-161b22?style=flat&logo=cloudflareworkers&logoColor=white" alt="Cloudflare Workers" />
+  <img src="https://img.shields.io/badge/TypeScript-161b22?style=flat&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Next.js-161b22?style=flat&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Linux-161b22?style=flat&logo=linux&logoColor=white" alt="Linux" />
+</p>
