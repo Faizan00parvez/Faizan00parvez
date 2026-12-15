@@ -5,7 +5,7 @@
 Currently building **[BeamTray](https://beamtray.site/)** — encrypted, zero-storage file transfer across iPhone, Windows, and browsers. Previously shipped **[DropHost](https://drophost.site/)** and published cloud scheduling research on **[IEEE Xplore](https://ieeexplore.ieee.org/document/11389684)**. Based in Greater Noida and open to Cloud, DevOps, and Systems Engineering roles.
 
 <p>
-  <a href="https://faizan00parvez.github.io/"><img src="https://img.shields.io/badge/Portfolio-faizan00parvez.github.io-161b22?style=flat&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://faizanxbuilds.github.io/"><img src="https://img.shields.io/badge/Portfolio-faizanxbuilds.github.io-161b22?style=flat&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://x.com/faizanxbuilds"><img src="https://img.shields.io/badge/X-@faizanxbuilds-161b22?style=flat&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://www.linkedin.com/in/faizan-parvez-59b8a91b9/"><img src="https://img.shields.io/badge/LinkedIn-Faizan_Parvez-161b22?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://ieeexplore.ieee.org/document/11389684"><img src="https://img.shields.io/badge/IEEE_Xplore-Published_Paper-161b22?style=flat&logo=ieee&logoColor=white" alt="IEEE Xplore" /></a>
