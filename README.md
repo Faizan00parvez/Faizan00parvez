@@ -1,8 +1,8 @@
 # Faizan Parvez
 
-**Cloud, DevOps & Full-Stack Engineer** building zero-storage web products, browser-runnable reliability labs, and automated cloud infrastructure.
+**Cloud & DevOps engineer based in Greater Noida.** I built BeamTray for private file transfers and DropHost for publishing static sites. I also build experiments that show how services fail and recover.
 
-Currently building **[BeamTray](https://beamtray.site/)** — encrypted, zero-storage file transfer across iPhone, Windows, and browsers. Previously shipped **[DropHost](https://drophost.site/)** and published cloud scheduling research on **[IEEE Xplore](https://ieeexplore.ieee.org/document/11389684)**. Based in Greater Noida and open to Cloud, DevOps, and Systems Engineering roles.
+**Open to Cloud, DevOps and Systems Engineering roles.** [Contact me on LinkedIn](https://www.linkedin.com/in/faizan-parvez-59b8a91b9/) · [View my résumé](https://faizanxbuilds.github.io/assets/Resume.pdf)
 
 <p>
   <a href="https://faizanxbuilds.github.io/"><img src="https://img.shields.io/badge/Portfolio-faizanxbuilds.github.io-161b22?style=flat&logo=vercel&logoColor=white" alt="Portfolio" /></a>
@@ -11,30 +11,21 @@ Currently building **[BeamTray](https://beamtray.site/)** — encrypted, zero-st
   <a href="https://ieeexplore.ieee.org/document/11389684"><img src="https://img.shields.io/badge/IEEE_Xplore-Published_Paper-161b22?style=flat&logo=ieee&logoColor=white" alt="IEEE Xplore" /></a>
 </p>
 
-<div align="center">
-  <br />
-  <a href="https://github.com/Faizan00parvez">
-    <img src="https://streak-stats.demolab.com?user=Faizan00parvez&background=0D1117&border=30363D&stroke=30363D&ring=39D353&fire=39D353&currStreakNum=FFFFFF&sideNums=E6EDF3&currStreakLabel=39D353&sideLabels=8B949E&dates=8B949E&border_radius=10" alt="Faizan Parvez GitHub Streak" />
-  </a>
-</div>
-
 ---
 
-### Shipped Products
+### Featured work
 
 | Project | What it does | Links |
 | :--- | :--- | :--- |
-| **BeamTray** | Zero-storage encrypted file transfer across iPhone, Windows, and browsers (multi-channel WebRTC, OPFS streaming, RAM-only HTTP/2 relay). | [Live](https://beamtray.site/) · [Code](https://github.com/Faizan00parvez/beamtray) |
-| **DropHost** | Zero-account static hosting with a built-in Form Inbox and class attendance sheets on Cloudflare Workers, Pages, and D1. | [Live](https://drophost.site/) · [Code](https://github.com/Faizan00parvez/drophost) |
-| **SeenByAI** | AI-search visibility audit and copy-paste fix engine for local businesses. | [Live](https://seenbyai-one.vercel.app/) · [Code](https://github.com/Faizan00parvez/seenbyai) |
-| **CommitBeat** | Interactive GitHub contribution graph turned into a live Web Audio synth & drum sequencer. | [Live](https://faizan00parvez.github.io/commit-beat/) · [Code](https://github.com/Faizan00parvez/commit-beat) |
+| **BeamTray** | Send encrypted files between iPhone, Windows and browsers without storing them on a server. Uses WebRTC with a RAM-only HTTP/2 relay. | [Live](https://beamtray.site/) · [Code](https://github.com/Faizan00parvez/beamtray) |
+| **DropHost** | Publish a static site without an account and collect form submissions in a built-in inbox. Runs on Cloudflare Workers, Pages and D1. | [Live](https://drophost.site/) · [Code](https://github.com/Faizan00parvez/drophost) |
+| **Slip 025** | **Incident lab.** Trace a 639 ms checkout to the shipping service and see why p95 stayed at 31.4 ms even as four orders missed the 200 ms target. | [Investigate](https://checkout-incident-lab.vercel.app/) · [Code](https://github.com/Faizan00parvez/checkout-incident-lab) |
+| **Holdpoint** | **Canary rollout simulator.** Replay two local HTTP runs to see why the router promoted one release and sent all traffic back to stable for the other. | [Replay](https://faizan00parvez.github.io/holdpoint/) · [Code](https://github.com/Faizan00parvez/holdpoint) |
 
 ---
 
 ### Cloud, DevOps & Reliability Labs
 
-- **Slip 025** — Interactive checkout latency incident lab built on 300 measured orders and distributed traces, showing how slow requests slip past overall p95. · [Investigate](https://checkout-incident-lab.vercel.app/) · [Code](https://github.com/Faizan00parvez/checkout-incident-lab)
-- **Holdpoint** — Canary rollout simulator with recorded promote/abort scenarios and automated error-threshold routing. · [Replay](https://faizan00parvez.github.io/holdpoint/) · [Code](https://github.com/Faizan00parvez/holdpoint)
 - **Backread** — Tooling to verify rollback compatibility before shipping releases. · [Code](https://github.com/Faizan00parvez/backread)
 - **PulseDeck** — Public uptime monitor using Git as the monitoring database, scheduled probing via GitHub Actions, and automatic incident issues. · [Live Status](https://faizanxbuilds-status.vercel.app/) · [Code](https://github.com/Faizan00parvez/pulsedeck)
 - **DeployWatch** — GitOps delivery pipeline using GitHub Actions, Helm, and Argo CD on Kubernetes. · [Code](https://github.com/faizanxbuilds/DeployWatch)
