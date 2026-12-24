@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 185" width="900" height="185" role="img" aria-labelledby="t d">
+  <title id="t">Holdpoint upgrade in three stages</title>
+  <desc id="d">Stage 1, the Holdpoint Node.js lab, is shipped. Stage 2, two Argo Rollouts pull requests, is in review. Stage 3, a Go CLI for offline AnalysisTemplate tests, is being built.</desc>
+  <style>
+    .m { font-family: 'SF Mono','JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+    .s { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; }
+    .dot { fill: none; stroke: #2dd4bf; stroke-width: 7; stroke-linecap: round; stroke-dasharray: 0.01 200; opacity: 0; animation: go 7s linear infinite; }
+    @keyframes go { 0% { stroke-dashoffset: 0; opacity: 0; } 4% { opacity: 1; } 82% { opacity: 1; } 86%, 100% { stroke-dashoffset: -100; opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .dot { animation: none; } }
+  </style>
+  <rect x="0.5" y="12.5" width="283" height="160" rx="8" fill="#161b22" stroke="#30363d"/>
+  <rect x="308.5" y="12.5" width="283" height="160" rx="8" fill="#161b22" stroke="#30363d"/>
+  <rect x="616.5" y="12.5" width="283" height="160" rx="8" fill="#161b22" stroke="#30363d"/>
+  <g fill="none" stroke-width="1.5">
+    <path d="M24 62H332" stroke="#3fb950"/>
+    <path d="M332 62H640" stroke="#58a6ff" stroke-dasharray="5 4"/>
+    <path d="M640 62H882" stroke="#30363d"/>
+    <path d="M293 57L299 62L293 67" stroke="#3fb950" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M601 57L607 62L601 67" stroke="#58a6ff" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path class="dot" pathLength="100" d="M24 62H640"/>
+  <g>
+    <text class="m" x="18" y="39" font-size="11.5" fill="#9198a1">01 · SRE LAB</text>
+    <rect x="196.5" y="25.5" width="71" height="19" rx="9.5" fill="#3fb950" fill-opacity="0.12" stroke="#3fb950" stroke-opacity="0.55"/>
+    <text class="m" x="232" y="38.6" font-size="10" font-weight="600" text-anchor="middle" fill="#3fb950">SHIPPED</text>
+    <circle cx="24" cy="62" r="5.5" fill="#161b22" stroke="#3fb950" stroke-width="2"/>
+    <text class="s" x="18" y="97" font-size="16" font-weight="600" fill="#f0f6fc">Holdpoint (Node.js)</text>
+    <text class="s" x="18" y="124" font-size="13" fill="#9198a1">Canary routing, failure injection</text>
+    <text class="s" x="18" y="145" font-size="13" fill="#9198a1">and rollback replay</text>
+  </g>
+  <g>
+    <text class="m" x="326" y="39" font-size="11.5" fill="#9198a1">02 · UPSTREAM CNCF</text>
+    <rect x="496.5" y="25.5" width="79" height="19" rx="9.5" fill="#58a6ff" fill-opacity="0.12" stroke="#58a6ff" stroke-opacity="0.55"/>
+    <text class="m" x="536" y="38.6" font-size="10" font-weight="600" text-anchor="middle" fill="#58a6ff">IN REVIEW</text>
+    <circle cx="332" cy="62" r="5.5" fill="#161b22" stroke="#58a6ff" stroke-width="2"/>
+    <text class="s" x="326" y="97" font-size="16" font-weight="600" fill="#f0f6fc">argoproj/argo-rollouts</text>
+    <text class="s" x="326" y="124" font-size="13" fill="#9198a1">PR #5337 Prometheus vector tests</text>
+    <text class="s" x="326" y="145" font-size="13" fill="#9198a1">PR #5338 analysis error docs</text>
+  </g>
+  <g>
+    <text class="m" x="634" y="39" font-size="11.5" fill="#9198a1">03 · HOLDPOINT CLI</text>
+    <rect x="808.5" y="25.5" width="75" height="19" rx="9.5" fill="#d29922" fill-opacity="0.12" stroke="#d29922" stroke-opacity="0.55"/>
+    <text class="m" x="846" y="38.6" font-size="10" font-weight="600" text-anchor="middle" fill="#d29922">BUILDING</text>
+    <circle cx="640" cy="62" r="5.5" fill="#161b22" stroke="#d29922" stroke-width="2"/>
+    <text class="s" x="634" y="97" font-size="16" font-weight="600" fill="#f0f6fc">Go + Prometheus fixtures</text>
+    <text class="s" x="634" y="124" font-size="13" fill="#9198a1">Offline AnalysisTemplate tests in</text>
+    <text class="s" x="634" y="145" font-size="13" fill="#9198a1">CI, compared with a kind cluster</text>
+  </g>
+</svg>
