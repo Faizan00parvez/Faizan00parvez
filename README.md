@@ -9,12 +9,12 @@
 <p>
   <a href="https://faizanxbuilds.github.io/"><img src="https://img.shields.io/badge/Portfolio-161b22?style=flat&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://x.com/faizanxbuilds"><img src="https://img.shields.io/badge/@faizanxbuilds-161b22?style=flat&logo=x&logoColor=white" alt="X, @faizanxbuilds" /></a>
-  <a href="https://www.linkedin.com/in/faizan-parvez-59b8a91b9/"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/faizan-parvez07/"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://faizanxbuilds.github.io/assets/Resume.pdf"><img src="https://img.shields.io/badge/Résumé-161b22?style=flat&logo=readdotcv&logoColor=white" alt="Résumé" /></a>
   <a href="https://ieeexplore.ieee.org/document/11389684"><img src="https://img.shields.io/badge/IEEE_Xplore-161b22?style=flat&logo=ieee&logoColor=white" alt="IEEE Xplore" /></a>
 </p>
 
-I'm open to Cloud, DevOps and Systems Engineering roles. [Message me on LinkedIn](https://www.linkedin.com/in/faizan-parvez-59b8a91b9/).
+I'm open to Cloud, DevOps and Systems Engineering roles. [Message me on LinkedIn](https://www.linkedin.com/in/faizan-parvez07/).
 
 ### Currently working on
 
@@ -22,15 +22,16 @@ I'm open to Cloud, DevOps and Systems Engineering roles. [Message me on LinkedIn
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/holdpoint-roadmap-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/holdpoint-roadmap-light.svg" />
-  <img src="./assets/holdpoint-roadmap-dark.svg" width="100%" alt="Holdpoint upgrade in three stages. The Node.js SRE lab is shipped, two Argo Rollouts pull requests are in review, and the Go CLI is being built." />
+  <img src="./assets/holdpoint-roadmap-dark.svg" width="100%" alt="Holdpoint upgrade in three stages. The Node.js SRE lab is shipped, two Argo Rollouts pull requests are in review, and the Go CLI v0.1 is verified with 9/9 kind parity on Argo Rollouts v1.11.0." />
 </picture>
 </p>
 
-I started Holdpoint as a local SRE canary lab. Right now I'm contributing upstream to Argo Rollouts and turning Holdpoint into a Go CLI that tests `AnalysisTemplate` policies offline in CI.
+I started Holdpoint as a local SRE canary lab. After opening two upstream PRs on Argo Rollouts, I shipped Holdpoint v0.1 in Go to test `AnalysisTemplate` policies offline in CI and verified 9/9 parity against a real Argo Rollouts `v1.11.0` controller in `kind`.
 
 <p>
   <a href="https://faizan00parvez.github.io/holdpoint/"><img src="https://img.shields.io/badge/Holdpoint-replay-0f766e?style=flat&labelColor=161b22" alt="Holdpoint replay" /></a>
-  <a href="https://github.com/Faizan00parvez/holdpoint"><img src="https://img.shields.io/badge/Holdpoint-code-0f766e?style=flat&logo=github&logoColor=white&labelColor=161b22" alt="Holdpoint code" /></a>
+  <a href="https://github.com/Faizan00parvez/holdpoint"><img src="https://img.shields.io/badge/Holdpoint-v0.1_CLI-238636?style=flat&logo=go&logoColor=white&labelColor=161b22" alt="Holdpoint v0.1 Go CLI" /></a>
+  <a href="https://github.com/Faizan00parvez/holdpoint/actions/runs/51928563382"><img src="https://img.shields.io/badge/kind_conformance-9%2F9_passing-238636?style=flat&logo=kubernetes&logoColor=white&labelColor=161b22" alt="kind conformance 9/9 passing" /></a>
   <a href="https://github.com/argoproj/argo-rollouts/pull/5337"><img src="https://img.shields.io/badge/PR_%235337-Prometheus_vector_tests-1f6feb?style=flat&logo=argo&logoColor=white&labelColor=161b22" alt="Argo Rollouts PR 5337, Prometheus vector tests" /></a>
   <a href="https://github.com/argoproj/argo-rollouts/pull/5338"><img src="https://img.shields.io/badge/PR_%235338-analysis_error_docs-1f6feb?style=flat&logo=argo&logoColor=white&labelColor=161b22" alt="Argo Rollouts PR 5338, analysis error docs" /></a>
 </p>
@@ -60,9 +61,9 @@ I started Holdpoint as a local SRE canary lab. Right now I'm contributing upstre
       <p><a href="https://checkout-incident-lab.vercel.app/">Investigate</a> · <a href="https://github.com/Faizan00parvez/checkout-incident-lab">Code</a></p>
     </td>
     <td width="50%" valign="top">
-      <code>SRE LAB -&gt; GO CLI</code>
+      <code>SRE LAB + GO CLI</code>
       <h4>Holdpoint</h4>
-      <p>Replay two local HTTP runs to see why the router promoted one release and rolled back the other. The Go CLI for Argo Rollouts policies is in progress.</p>
+      <p>Started as a local HTTP canary lab, now includes a Go CLI for testing native Argo Rollouts <code>AnalysisTemplate</code> policies offline in CI, verified against a live <code>v1.11.0</code> kind cluster.</p>
       <p><a href="https://faizan00parvez.github.io/holdpoint/">Replay</a> · <a href="https://github.com/Faizan00parvez/holdpoint">Code</a></p>
     </td>
   </tr>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 185" width="900" height="185" role="img" aria-labelledby="t d">
   <title id="t">Holdpoint upgrade in three stages</title>
-  <desc id="d">Stage 1, the Holdpoint Node.js lab, is shipped. Stage 2, two Argo Rollouts pull requests, is in review. Stage 3, a Go CLI for offline AnalysisTemplate tests, is being built.</desc>
+  <desc id="d">Stage 1, the Holdpoint Node.js lab, is shipped. Stage 2, two Argo Rollouts pull requests, is in review. Stage 3, the Go CLI for offline AnalysisTemplate tests, is verified against a live Argo Rollouts v1.11.0 kind cluster.</desc>
   <style>
     .m { font-family: 'SF Mono','JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
     .s { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; }
@@ -39,11 +39,11 @@
   </g>
   <g>
     <text class="m" x="634" y="39" font-size="11.5" fill="#9198a1">03 · HOLDPOINT CLI</text>
-    <rect x="808.5" y="25.5" width="75" height="19" rx="9.5" fill="#d29922" fill-opacity="0.12" stroke="#d29922" stroke-opacity="0.55"/>
-    <text class="m" x="846" y="38.6" font-size="10" font-weight="600" text-anchor="middle" fill="#d29922">BUILDING</text>
-    <circle cx="640" cy="62" r="5.5" fill="#161b22" stroke="#d29922" stroke-width="2"/>
+    <rect x="808.5" y="25.5" width="75" height="19" rx="9.5" fill="#3fb950" fill-opacity="0.12" stroke="#3fb950" stroke-opacity="0.55"/>
+    <text class="m" x="846" y="38.6" font-size="10" font-weight="600" text-anchor="middle" fill="#3fb950">VERIFIED</text>
+    <circle cx="640" cy="62" r="5.5" fill="#161b22" stroke="#3fb950" stroke-width="2"/>
     <text class="s" x="634" y="97" font-size="16" font-weight="600" fill="#f0f6fc">Go + Prometheus fixtures</text>
-    <text class="s" x="634" y="124" font-size="13" fill="#9198a1">Offline AnalysisTemplate tests in</text>
-    <text class="s" x="634" y="145" font-size="13" fill="#9198a1">CI, compared with a kind cluster</text>
+    <text class="s" x="634" y="124" font-size="13" fill="#9198a1">Offline AnalysisTemplate CI CLI,</text>
+    <text class="s" x="634" y="145" font-size="13" fill="#9198a1">9/9 kind parity on v1.11.0</text>
   </g>
 </svg>
