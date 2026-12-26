@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 185" width="900" height="185" role="img" aria-labelledby="t d">
   <title id="t">Holdpoint upgrade in three stages</title>
-  <desc id="d">Stage 1, the Holdpoint Node.js lab, is shipped. Stage 2, two Argo Rollouts pull requests, is in review. Stage 3, the Go CLI for offline AnalysisTemplate tests, is verified against a live Argo Rollouts v1.11.0 kind cluster.</desc>
+  <desc id="d">Stage 1, the Holdpoint Node.js lab, is shipped. Stage 2, two open Argo Rollouts pull requests, is in review. Stage 3, the Go CLI for offline AnalysisTemplate tests, matches a live Argo Rollouts v1.11.0 controller in kind.</desc>
   <style>
     .m { font-family: 'SF Mono','JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
     .s { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; }
@@ -29,7 +29,7 @@
     <text class="s" x="18" y="145" font-size="13" fill="#9198a1">and rollback replay</text>
   </g>
   <g>
-    <text class="m" x="326" y="39" font-size="11.5" fill="#9198a1">02 · UPSTREAM CNCF</text>
+    <text class="m" x="326" y="39" font-size="11.5" fill="#9198a1">02 · UPSTREAM PRS</text>
     <rect x="496.5" y="25.5" width="79" height="19" rx="9.5" fill="#58a6ff" fill-opacity="0.12" stroke="#58a6ff" stroke-opacity="0.55"/>
     <text class="m" x="536" y="38.6" font-size="10" font-weight="600" text-anchor="middle" fill="#58a6ff">IN REVIEW</text>
     <circle cx="332" cy="62" r="5.5" fill="#161b22" stroke="#58a6ff" stroke-width="2"/>
@@ -43,7 +43,7 @@
     <text class="m" x="846" y="38.6" font-size="10" font-weight="600" text-anchor="middle" fill="#3fb950">VERIFIED</text>
     <circle cx="640" cy="62" r="5.5" fill="#161b22" stroke="#3fb950" stroke-width="2"/>
     <text class="s" x="634" y="97" font-size="16" font-weight="600" fill="#f0f6fc">Go + Prometheus fixtures</text>
-    <text class="s" x="634" y="124" font-size="13" fill="#9198a1">Offline AnalysisTemplate CI CLI,</text>
-    <text class="s" x="634" y="145" font-size="13" fill="#9198a1">9/9 kind parity on v1.11.0</text>
+    <text class="s" x="634" y="124" font-size="13" fill="#9198a1">Offline AnalysisTemplate tests,</text>
+    <text class="s" x="634" y="145" font-size="13" fill="#9198a1">13/13 kind checks (v1.11.0)</text>
   </g>
 </svg>
